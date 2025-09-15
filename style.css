@@ -11,18 +11,28 @@ h2 {
 }
 
 .search-container {
-  margin: 10px 0;
+  display: flex;
+  width: 100%;
+  max-width: 100%;
 }
 
 .search-container input {
-  width: 92%;
-  padding: 8px;
+  flex: 1;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-right: none;
+  border-radius: 8px 0 0 8px;
+  outline: none;
 }
 
 .search-container button {
-  padding: 8px 12px;
-  background: black;
+  padding: 10px 20px;
+  font-size: 16px;
+  border: 1px solid wheat;
+  background-color: black;
   color: white;
+  border-radius: 0 8px 8px 0;
   cursor: pointer;
 }
 
@@ -46,7 +56,8 @@ table {
   background: white;
 }
 
-th, td {
+th,
+td {
   border: 1px solid #ccc;
   padding: 10px;
   text-align: left;
