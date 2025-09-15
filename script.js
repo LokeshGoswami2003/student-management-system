@@ -12,6 +12,22 @@ document.addEventListener("DOMContentLoaded", () => {
 
 // Render Table
 function renderTable(data) {
+    document.getElementById("table-container").innerHTML = `
+    <table id="studentTable">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Name</th>
+          <th>Gender</th>
+          <th>Class</th>
+          <th>Marks</th>
+          <th>Passing</th>
+          <th>Email</th>
+        </tr>
+      </thead>
+      <tbody id="tableBody"></tbody>
+    </table>
+  `;
   const tableBody = document.getElementById("tableBody");
   tableBody.innerHTML = "";
 
