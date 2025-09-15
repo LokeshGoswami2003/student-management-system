@@ -1,0 +1,59 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background: #f1f1f1;
+}
+
+h2 {
+  background: black;
+  color: white;
+  padding: 10px;
+}
+
+.search-container {
+  margin: 10px 0;
+}
+
+.search-container input {
+  width: 92%;
+  padding: 8px;
+}
+
+.search-container button {
+  padding: 8px 12px;
+  background: black;
+  color: white;
+  cursor: pointer;
+}
+
+.btn-container {
+  display: flex;
+  justify-content: space-between;
+  margin: 15px 0;
+}
+
+.btn-container button {
+  padding: 10px;
+  background: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: left;
+}
+
+img {
+  border-radius: 50%;
+  vertical-align: middle;
+  margin-right: 10px;
+}
